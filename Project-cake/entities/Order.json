@@ -1,0 +1,105 @@
+{
+  "name": "Order",
+  "type": "object",
+  "properties": {
+    "order_code": {
+      "type": "string",
+      "title": "M\u00e3 \u0111\u01a1n h\u00e0ng"
+    },
+    "customer_id": {
+      "type": "string",
+      "title": "ID Kh\u00e1ch h\u00e0ng"
+    },
+    "customer_name": {
+      "type": "string",
+      "title": "T\u00ean kh\u00e1ch h\u00e0ng"
+    },
+    "customer_phone": {
+      "type": "string",
+      "title": "S\u1ed1 \u0111i\u1ec7n tho\u1ea1i"
+    },
+    "customer_email": {
+      "type": "string",
+      "title": "Email"
+    },
+    "shipping_address": {
+      "type": "string",
+      "title": "\u0110\u1ecba ch\u1ec9 giao h\u00e0ng"
+    },
+    "note": {
+      "type": "string",
+      "title": "Ghi ch\u00fa"
+    },
+    "items": {
+      "type": "array",
+      "title": "S\u1ea3n ph\u1ea9m",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_id": {
+            "type": "string"
+          },
+          "product_name": {
+            "type": "string"
+          },
+          "product_image": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer"
+          },
+          "unit_price": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "subtotal": {
+      "type": "number",
+      "title": "T\u1ed5ng ti\u1ec1n h\u00e0ng"
+    },
+    "discount_amount": {
+      "type": "number",
+      "title": "Ti\u1ec1n gi\u1ea3m gi\u00e1",
+      "default": 0
+    },
+    "voucher_code": {
+      "type": "string",
+      "title": "M\u00e3 voucher"
+    },
+    "total_amount": {
+      "type": "number",
+      "title": "T\u1ed5ng thanh to\u00e1n"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "cod",
+        "bank_transfer"
+      ],
+      "title": "Ph\u01b0\u01a1ng th\u1ee9c thanh to\u00e1n",
+      "default": "cod"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "confirmed",
+        "preparing",
+        "shipping",
+        "completed",
+        "cancelled"
+      ],
+      "title": "Tr\u1ea1ng th\u00e1i \u0111\u01a1n h\u00e0ng",
+      "default": "pending"
+    }
+  },
+  "required": [
+    "order_code",
+    "customer_name",
+    "customer_phone",
+    "shipping_address",
+    "items",
+    "total_amount"
+  ]
+}

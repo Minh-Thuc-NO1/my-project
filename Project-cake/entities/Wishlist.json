@@ -1,0 +1,20 @@
+{
+  "name": "Wishlist",
+  "type": "object",
+  "properties": {
+    "customer_id": {
+      "type": "string",
+      "title": "ID Kh\u00e1ch h\u00e0ng"
+    },
+    "product_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Danh s\u00e1ch s\u1ea3n ph\u1ea9m y\u00eau th\u00edch"
+    }
+  },
+  "required": [
+    "customer_id"
+  ]
+}

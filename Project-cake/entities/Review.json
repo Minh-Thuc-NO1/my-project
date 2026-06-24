@@ -1,0 +1,38 @@
+{
+  "name": "Review",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "title": "ID S\u1ea3n ph\u1ea9m"
+    },
+    "customer_id": {
+      "type": "string",
+      "title": "ID Kh\u00e1ch h\u00e0ng"
+    },
+    "customer_name": {
+      "type": "string",
+      "title": "T\u00ean kh\u00e1ch h\u00e0ng"
+    },
+    "rating": {
+      "type": "integer",
+      "title": "Sao \u0111\u00e1nh gi\u00e1",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "comment": {
+      "type": "string",
+      "title": "B\u00ecnh lu\u1eadn"
+    },
+    "is_approved": {
+      "type": "boolean",
+      "title": "\u0110\u00e3 duy\u1ec7t",
+      "default": true
+    }
+  },
+  "required": [
+    "product_id",
+    "customer_id",
+    "rating"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Voucher",
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "string",
+      "title": "M\u00e3 voucher"
+    },
+    "name": {
+      "type": "string",
+      "title": "T\u00ean ch\u01b0\u01a1ng tr\u00ecnh"
+    },
+    "discount_type": {
+      "type": "string",
+      "enum": [
+        "percent",
+        "fixed"
+      ],
+      "title": "Lo\u1ea1i gi\u1ea3m gi\u00e1"
+    },
+    "discount_value": {
+      "type": "number",
+      "title": "Gi\u00e1 tr\u1ecb gi\u1ea3m"
+    },
+    "min_order_value": {
+      "type": "number",
+      "title": "\u0110\u01a1n h\u00e0ng t\u1ed1i thi\u1ec3u",
+      "default": 0
+    },
+    "max_discount": {
+      "type": "number",
+      "title": "Gi\u1ea3m t\u1ed1i \u0111a (cho lo\u1ea1i %)"
+    },
+    "max_uses": {
+      "type": "integer",
+      "title": "S\u1ed1 l\u1ea7n d\u00f9ng t\u1ed1i \u0111a"
+    },
+    "used_count": {
+      "type": "integer",
+      "title": "S\u1ed1 l\u1ea7n \u0111\u00e3 d\u00f9ng",
+      "default": 0
+    },
+    "expiry_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Ng\u00e0y h\u1ebft h\u1ea1n"
+    },
+    "is_active": {
+      "type": "boolean",
+      "title": "K\u00edch ho\u1ea1t",
+      "default": true
+    }
+  },
+  "required": [
+    "code",
+    "discount_type",
+    "discount_value"
+  ]
+}

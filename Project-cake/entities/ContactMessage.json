@@ -1,0 +1,32 @@
+{
+  "name": "ContactMessage",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "H\u1ecd t\u00ean"
+    },
+    "email": {
+      "type": "string",
+      "title": "Email"
+    },
+    "phone": {
+      "type": "string",
+      "title": "S\u1ed1 \u0111i\u1ec7n tho\u1ea1i"
+    },
+    "content": {
+      "type": "string",
+      "title": "N\u1ed9i dung"
+    },
+    "is_read": {
+      "type": "boolean",
+      "title": "\u0110\u00e3 \u0111\u1ecdc",
+      "default": false
+    }
+  },
+  "required": [
+    "name",
+    "email",
+    "content"
+  ]
+}

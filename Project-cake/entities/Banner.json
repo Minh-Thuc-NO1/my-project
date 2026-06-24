@@ -1,0 +1,41 @@
+{
+  "name": "Banner",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Ti\u00eau \u0111\u1ec1"
+    },
+    "subtitle": {
+      "type": "string",
+      "title": "Ph\u1ee5 \u0111\u1ec1"
+    },
+    "image": {
+      "type": "string",
+      "format": "uri",
+      "title": "H\u00ecnh \u1ea3nh"
+    },
+    "link_url": {
+      "type": "string",
+      "title": "\u0110\u01b0\u1eddng d\u1eabn"
+    },
+    "cta_text": {
+      "type": "string",
+      "title": "N\u00fat CTA",
+      "default": "Kh\u00e1m ph\u00e1 ngay"
+    },
+    "order": {
+      "type": "integer",
+      "title": "Th\u1ee9 t\u1ef1 hi\u1ec3n th\u1ecb",
+      "default": 0
+    },
+    "is_active": {
+      "type": "boolean",
+      "title": "K\u00edch ho\u1ea1t",
+      "default": true
+    }
+  },
+  "required": [
+    "image"
+  ]
+}

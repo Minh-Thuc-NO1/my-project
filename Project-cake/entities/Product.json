@@ -1,0 +1,93 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "T\u00ean b\u00e1nh"
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      },
+      "title": "H\u00ecnh \u1ea3nh"
+    },
+    "price": {
+      "type": "number",
+      "title": "Gi\u00e1 (VN\u0110)"
+    },
+    "original_price": {
+      "type": "number",
+      "title": "Gi\u00e1 g\u1ed1c (VN\u0110)"
+    },
+    "category_id": {
+      "type": "string",
+      "title": "Danh m\u1ee5c"
+    },
+    "description": {
+      "type": "string",
+      "title": "M\u00f4 t\u1ea3"
+    },
+    "ingredients": {
+      "type": "string",
+      "title": "Th\u00e0nh ph\u1ea7n"
+    },
+    "weight": {
+      "type": "string",
+      "title": "Kh\u1ed1i l\u01b0\u1ee3ng"
+    },
+    "flavor_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "H\u01b0\u01a1ng v\u1ecb n\u1ed5i b\u1eadt"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "title": "S\u1ea3n ph\u1ea9m n\u1ed5i b\u1eadt",
+      "default": false
+    },
+    "is_seasonal": {
+      "type": "boolean",
+      "title": "S\u1ea3n ph\u1ea9m theo m\u00f9a",
+      "default": false
+    },
+    "is_new": {
+      "type": "boolean",
+      "title": "S\u1ea3n ph\u1ea9m m\u1edbi",
+      "default": false
+    },
+    "sold_count": {
+      "type": "integer",
+      "title": "S\u1ed1 l\u01b0\u1ee3ng \u0111\u00e3 b\u00e1n",
+      "default": 0
+    },
+    "avg_rating": {
+      "type": "number",
+      "title": "\u0110i\u1ec3m \u0111\u00e1nh gi\u00e1 trung b\u00ecnh",
+      "default": 0
+    },
+    "review_count": {
+      "type": "integer",
+      "title": "S\u1ed1 l\u01b0\u1ee3ng \u0111\u00e1nh gi\u00e1",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive",
+        "out_of_stock"
+      ],
+      "title": "Tr\u1ea1ng th\u00e1i",
+      "default": "active"
+    }
+  },
+  "required": [
+    "name",
+    "price"
+  ]
+}
